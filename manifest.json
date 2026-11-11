@@ -40,5 +40,10 @@
                         "tag":  "RWMagnifier-0.1.7",
                         "url":  "https://github.com/Xeno1177/releases/releases/download/RWMagnifier-0.1.7/RWMagnifier-0.1.7-win-x64.zip",
                         "published_at":  "2026-11-07T16:16:10Z"
-                    }
+                    },
+    "RWPedals":  {
+                     "tag":  "RWPedals-0.1.0",
+                     "url":  "https://github.com/Xeno1177/releases/releases/download/RWPedals-0.1.0/RWPedals-0.1.0-win-x64.zip",
+                     "published_at":  "2026-11-11T17:05:03Z"
+                 }
 }
