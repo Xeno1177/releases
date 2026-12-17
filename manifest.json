@@ -47,5 +47,12 @@
                      "published_at":  "2026-12-16T22:57:49Z",
                      "sha256":  "53572bc30993d8f0b92a37da7d01df89f8693caf4d52ba538a3cb1ae73bd6482",
                      "size":  75140756
-                 }
+                 },
+    "RWLauncher":  {
+                       "tag":  "RWLauncher-0.1.0",
+                       "url":  "https://github.com/Xeno1177/releases/releases/download/RWLauncher-0.1.0/RWLauncher-0.1.0-win-x64.zip",
+                       "published_at":  "2026-12-17T17:22:38Z",
+                       "sha256":  "cf7be2870bb89151fbf3e857378812b2e6926bb730b9046244eb6beac756911f",
+                       "size":  63964424
+                   }
 }
