@@ -56,10 +56,10 @@
                        "size":  63964424
                    },
     "RWStatus":  {
-                     "tag":  "RWStatus-1.0.0",
-                     "url":  "https://github.com/Xeno1177/releases/releases/download/RWStatus-1.0.0/RWStatus-1.0.0-win-x64.zip",
-                     "published_at":  "2026-12-27T16:53:20Z",
-                     "sha256":  "0a6aad3f0b23fe3138e325bdd965b6bba6232aa57b539c435fddef6e52fc354e",
-                     "size":  63859699
+                     "tag":  "RWStatus-1.0.1",
+                     "url":  "https://github.com/Xeno1177/releases/releases/download/RWStatus-1.0.1/RWStatus-1.0.1-win-x64.zip",
+                     "published_at":  "2026-12-27T17:08:17Z",
+                     "sha256":  "fae36c85a8a29affd302cdfdabe923cad1a81580f0637074b5c28ff420b17121",
+                     "size":  63858399
                  }
 }
