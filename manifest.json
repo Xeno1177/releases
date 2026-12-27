@@ -48,18 +48,18 @@
                      "sha256":  "53572bc30993d8f0b92a37da7d01df89f8693caf4d52ba538a3cb1ae73bd6482",
                      "size":  75140756
                  },
-    "RWLauncher":  {
-                       "tag":  "RWLauncher-0.1.0",
-                       "url":  "https://github.com/Xeno1177/releases/releases/download/RWLauncher-0.1.0/RWLauncher-0.1.0-win-x64.zip",
-                       "published_at":  "2026-12-17T17:22:38Z",
-                       "sha256":  "cf7be2870bb89151fbf3e857378812b2e6926bb730b9046244eb6beac756911f",
-                       "size":  63964424
-                   },
     "RWStatus":  {
                      "tag":  "RWStatus-1.0.1",
                      "url":  "https://github.com/Xeno1177/releases/releases/download/RWStatus-1.0.1/RWStatus-1.0.1-win-x64.zip",
                      "published_at":  "2026-12-27T17:08:17Z",
                      "sha256":  "fae36c85a8a29affd302cdfdabe923cad1a81580f0637074b5c28ff420b17121",
                      "size":  63858399
-                 }
+                 },
+    "RWLauncher":  {
+                       "tag":  "RWLauncher-0.1.1",
+                       "url":  "https://github.com/Xeno1177/releases/releases/download/RWLauncher-0.1.1/RWLauncher-0.1.1-win-x64.zip",
+                       "published_at":  "2026-12-27T17:23:46Z",
+                       "sha256":  "ca33b4e3705855426b5757c12c0104b4164e1f7ca05aa203b781ff89066482be",
+                       "size":  63985157
+                   }
 }
