@@ -54,5 +54,12 @@
                        "published_at":  "2026-12-17T17:22:38Z",
                        "sha256":  "cf7be2870bb89151fbf3e857378812b2e6926bb730b9046244eb6beac756911f",
                        "size":  63964424
-                   }
+                   },
+    "RWStatus":  {
+                     "tag":  "RWStatus-1.0.0",
+                     "url":  "https://github.com/Xeno1177/releases/releases/download/RWStatus-1.0.0/RWStatus-1.0.0-win-x64.zip",
+                     "published_at":  "2026-12-27T16:53:20Z",
+                     "sha256":  "0a6aad3f0b23fe3138e325bdd965b6bba6232aa57b539c435fddef6e52fc354e",
+                     "size":  63859699
+                 }
 }
