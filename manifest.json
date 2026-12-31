@@ -61,5 +61,12 @@
                        "published_at":  "2026-12-27T17:23:46Z",
                        "sha256":  "ca33b4e3705855426b5757c12c0104b4164e1f7ca05aa203b781ff89066482be",
                        "size":  63985157
-                   }
+                   },
+    "EAP":  {
+                "tag":  "EAP-0.1.0",
+                "url":  "https://github.com/Xeno1177/releases/releases/download/EAP-0.1.0/EAP-0.1.0-win-x64.zip",
+                "published_at":  "2026-12-31T21:46:56Z",
+                "sha256":  "2581da65a2a25d2f6c3c0559070f3713feab8eab69be7123d4a63b933a20af65",
+                "size":  63868432
+            }
 }
