@@ -1,4 +1,4 @@
-﻿{
+{
     "IcarusMods":  {
                        "tag":  "IcarusMods-W247",
                        "url":  "https://github.com/Xeno1177/releases/releases/download/IcarusMods-W247/IcarusMods-W247.zip",
@@ -68,5 +68,12 @@
                 "published_at":  "2026-12-31T21:46:56Z",
                 "sha256":  "2581da65a2a25d2f6c3c0559070f3713feab8eab69be7123d4a63b933a20af65",
                 "size":  63868432
-            }
+            },
+    "Autodoors":  {
+                      "tag":  "Autodoors-0.2.1",
+                      "url":  "https://github.com/Xeno1177/releases/releases/download/Autodoors-0.2.1/Autodoors-0.2.1-kiln.zip",
+                      "published_at":  "2026-12-31T21:49:14Z",
+                      "sha256":  "338c43ae5fb53a54b6db1080d2025fcb4dba43354604e0e19abb22e5b685c40b",
+                      "size":  19500
+                  }
 }
