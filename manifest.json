@@ -1,14 +1,4 @@
 ﻿{
-    "IcarusMods":  {
-                       "tag":  "IcarusMods-W247",
-                       "url":  "https://github.com/Xeno1177/releases/releases/download/IcarusMods-W247/IcarusMods-W247.zip",
-                       "sha256":  "3eb40910cab4a3b7488d62ba6a17a40e7b62ab24ee4fc18ff20e6315a5b72e57",
-                       "published_at":  "2026-10-22T19:35:24Z",
-                       "files":  {
-                                     "PacklandsServer_W247_P.pak":  "c6251dc116e51d28ab436958254dbd1d483ad4bfa64102d03f0afcc29b13db70",
-                                     "TameHealthBoost_W247_P.pak":  "a91232821dca2a257d732847f9fbebe733f3e1f166d405cb13d6f78c5368d2de"
-                                 }
-                   },
     "PacklandsIMM":  {
                          "tag":  "PacklandsIMM-1.0.0",
                          "url":  "https://github.com/Xeno1177/releases/releases/download/PacklandsIMM-1.0.0/PacklandsIMM-1.0.0-win-x64.zip",
@@ -75,5 +65,15 @@
                        "published_at":  "2026-12-31T21:51:36Z",
                        "sha256":  "36de821f1716e90905a5649af578a27734fc6820bd9201c886a4862a501bd790",
                        "size":  64000662
+                   },
+    "IcarusMods":  {
+                       "tag":  "IcarusMods-W264",
+                       "url":  "https://github.com/Xeno1177/releases/releases/download/IcarusMods-W264/IcarusMods-W264.zip",
+                       "sha256":  "463785bffd22cfea88d6e4276c1466a408ee7d1da6add32171f424085a6bd72a",
+                       "published_at":  "2026-12-31T23:11:46Z",
+                       "files":  {
+                                     "PacklandsServer_W264_P.pak":  "80ec0882f4b564dbb8a07b1228f7b6ad3b1b7b44e999902666d0881dd23cd167",
+                                     "TameHealthBoost_W264_P.pak":  "e16fbe7843ca2c4b2a1139b856c72a1bf889cdaebd23cb1447c8242e022001bd"
+                                 }
                    }
 }
