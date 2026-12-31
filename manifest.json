@@ -1,4 +1,4 @@
-{
+﻿{
     "IcarusMods":  {
                        "tag":  "IcarusMods-W247",
                        "url":  "https://github.com/Xeno1177/releases/releases/download/IcarusMods-W247/IcarusMods-W247.zip",
@@ -55,13 +55,6 @@
                      "sha256":  "fae36c85a8a29affd302cdfdabe923cad1a81580f0637074b5c28ff420b17121",
                      "size":  63858399
                  },
-    "RWLauncher":  {
-                       "tag":  "RWLauncher-0.1.1",
-                       "url":  "https://github.com/Xeno1177/releases/releases/download/RWLauncher-0.1.1/RWLauncher-0.1.1-win-x64.zip",
-                       "published_at":  "2026-12-27T17:23:46Z",
-                       "sha256":  "ca33b4e3705855426b5757c12c0104b4164e1f7ca05aa203b781ff89066482be",
-                       "size":  63985157
-                   },
     "EAP":  {
                 "tag":  "EAP-0.1.0",
                 "url":  "https://github.com/Xeno1177/releases/releases/download/EAP-0.1.0/EAP-0.1.0-win-x64.zip",
@@ -75,5 +68,12 @@
                       "published_at":  "2026-12-31T21:49:14Z",
                       "sha256":  "338c43ae5fb53a54b6db1080d2025fcb4dba43354604e0e19abb22e5b685c40b",
                       "size":  19500
-                  }
+                  },
+    "RWLauncher":  {
+                       "tag":  "RWLauncher-0.1.2",
+                       "url":  "https://github.com/Xeno1177/releases/releases/download/RWLauncher-0.1.2/RWLauncher-0.1.2-win-x64.zip",
+                       "published_at":  "2026-12-31T21:51:36Z",
+                       "sha256":  "36de821f1716e90905a5649af578a27734fc6820bd9201c886a4862a501bd790",
+                       "size":  64000662
+                   }
 }
